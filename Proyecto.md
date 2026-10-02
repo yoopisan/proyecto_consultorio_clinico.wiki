@@ -1,3 +1,4 @@
+# Diagramas de clase.
 <img width="553" height="715" alt="image" src="https://github.com/user-attachments/assets/782b3c2c-da6c-4302-ad30-67d46a0e8c72" />
 <img width="559" height="720" alt="image" src="https://github.com/user-attachments/assets/9b4db093-7360-4b1f-ae88-e2ab4b186bcc" />
 <img width="563" height="700" alt="image" src="https://github.com/user-attachments/assets/e1e6b029-5e8a-4fc0-8453-dbd9ff186862" />
@@ -5,6 +6,7 @@
 <img width="940" height="593" alt="image" src="https://github.com/user-attachments/assets/e51986d9-9239-4a5d-968b-f33791f4b92d" />
 <img width="528" height="331" alt="image" src="https://github.com/user-attachments/assets/acb5ff49-5401-4175-9f56-10541613491e" />
 
+# Diseño de clases.
 En el diseño de las clases opté por lo siguiente:
 -	Principal
 -	Doctor
@@ -14,7 +16,7 @@ En el diseño de las clases opté por lo siguiente:
 
 Cada una con sus correspondientes atributos que vienen desglosados a continuación.
 
-Clase Doctor
+## Clase Doctor
 Nombre
 Doctor
 Atributos
@@ -30,7 +32,7 @@ Métodos
 + setEspecialidad(especialidad : String)
 + toString() : String
 
-Clase Paciente
+## Clase Paciente
 Nombre
 Paciente
 Atributos
@@ -43,7 +45,7 @@ Métodos
 + setNombreCompleto(nombreCompleto : String)
 + toString() : String
 
-Clase Cita
+## Clase Cita
 Esta clase tendrá los datos propios de la cita y las referencias al doctor y paciente.
 Atributos
 - id : String
@@ -62,7 +64,7 @@ Métodos
 + setMotivo(motivo : String)
 + toString() : String
 
-Clase ArchivoCSV
+## Clase ArchivoCSV
 Esta sería una clase auxiliar para encargarse de guardar y cargar los datos.
 Nombre
 ArchivoCSV
@@ -75,7 +77,7 @@ Métodos
 + cargarCitas() : List<Cita>
 La razón de tener esta clase es que el documento indica que la información deberá almacenarse en archivos, preferentemente CSV.
 
-Clase Principal
+## Clase Principal
 Será la clase que controle el programa.
 Atributos
 - doctores : List<Doctor>
