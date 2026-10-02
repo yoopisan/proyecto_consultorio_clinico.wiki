@@ -1,0 +1,1 @@
+El Sistema de Administración de Citas Médicas es una aplicación desarrollada en Java que permite administrar doctores, pacientes y citas de un consultorio clínico. La aplicación almacena la información mediante archivos CSV y permite consultar la información registrada desde un menú de consola.
